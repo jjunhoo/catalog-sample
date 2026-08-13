@@ -1,0 +1,12 @@
+target/
+.git/
+.github/
+.idea/
+.vscode/
+.cursor/
+.superpowers/
+**/*.iml
+README-assets/
+tmp/
+logs/
+*.log
